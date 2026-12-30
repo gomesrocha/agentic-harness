@@ -1,6 +1,6 @@
 # Agentic Harness
 
-Harness Engineering agnóstico de linguagem para Claude Code e Google Antigravity, por **Prof. Fábio Gomes Rocha** ([fabiogomesrocha.com](https://fabiogomesrocha.com)).
+Harness Engineering agnóstico de linguagem para Claude Code e Google Antigravity, por **Prof. Fabio Gomes Rocha** ([fabiogomesrocha.com](https://fabiogomesrocha.com)).
 
 Um repositório didático para separar contratos de engenharia da ferramenta de IA, aplicar gates reproduzíveis e vincular evidências ao commit avaliado. Python 3.10+ e Git; sem dependências Python de terceiros.
 
