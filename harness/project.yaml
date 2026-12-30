@@ -1,0 +1,13 @@
+# Human-readable conceptual policy; the example runner reads profiles/*.json.
+project:
+  name: example
+  language: python
+execution:
+  max_attempts: 3
+  timeout_seconds: 120
+  consecutive_failure_limit: 3
+policy:
+  allow_push: false
+  allow_deploy: false
+  require_independent_evaluation: true
+  require_clean_git: true

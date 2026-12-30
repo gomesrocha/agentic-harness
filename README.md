@@ -68,7 +68,7 @@ Um PASS não é suficiente se SHA, estado da árvore ou hash dos gates divergire
 
 ## Limites e próximos passos
 
-Este é um **starter kit didático**, não um serviço pronto para produção. Os gates e o fluxo simulado foram testados localmente. Os adaptadores são templates baseados nas documentações oficiais, ainda não validados em sessões reais de Claude Code e Antigravity. O código não implementa o executor automático de agentes, overnight drain, locking, circuit breaker, quotas, isolamento de processos, autenticação de evidências ou integração Jira. Os contratos descrevem a evolução. Comandos de build/test são código e só devem rodar em projetos e ambientes confiáveis. Os testes existentes no candidato podem ser adulterados; use testes de aceitação externos e imutáveis para produção.
+Este é um **starter kit didático**, não um serviço pronto para produção. Os 10 testes automatizados dos gates e o fluxo simulado foram executados com sucesso localmente. Os adaptadores são templates baseados nas documentações oficiais, ainda não validados em sessões reais de Claude Code e Antigravity. O código não implementa o executor automático de agentes, overnight drain, locking, circuit breaker, quotas, isolamento de processos, autenticação de evidências ou integração Jira. Os contratos descrevem a evolução. Comandos de build/test são código e só devem rodar em projetos e ambientes confiáveis. Os testes existentes no candidato podem ser adulterados; use testes de aceitação externos e imutáveis para produção.
 
 ## Documentação
 

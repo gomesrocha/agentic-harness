@@ -1,0 +1,6 @@
+{
+  "branch": "main",
+  "test": ["npm", "test"],
+  "allowed_paths": ["src/", "tests/"],
+  "timeout_seconds": 120
+}

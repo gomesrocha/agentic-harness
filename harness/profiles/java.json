@@ -1,0 +1,6 @@
+{
+  "branch": "main",
+  "test": ["./mvnw", "verify"],
+  "allowed_paths": ["src/main/", "src/test/"],
+  "timeout_seconds": 120
+}
