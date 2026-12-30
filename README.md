@@ -4,6 +4,8 @@ Harness Engineering agnóstico de linguagem para Claude Code e Google Antigravit
 
 Um repositório didático para separar contratos de engenharia da ferramenta de IA, aplicar gates reproduzíveis e vincular evidências ao commit avaliado. Python 3.10+ e Git; sem dependências Python de terceiros.
 
+**Artigo completo:** [Harness Engineering na prática — Claude Code e Google Antigravity](https://fabiogomesrocha.com/2026/12/30/harness-engineering-claude-code-antigravity/).
+
 ## Experimente sem tokens, sem serviços externos
 
 ```bash
